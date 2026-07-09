@@ -1,0 +1,9 @@
+Problem 9:
+Step 1: Start
+Step 2: Ask the user to enter the point differential. Store it as diff
+Step 3: Check if diff is greater than 0
+Step 4: If yes, display "Win"
+Step 5: If no, check if diff is less than 0
+Step 6: If yes, display "Loss"
+Step 7: If no, display "Tie"
+Step 8: End

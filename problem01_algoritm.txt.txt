@@ -1,0 +1,7 @@
+Problem 1: 
+Step 1: Start
+Step 2: Ask the user to enter the distance goal. Store it as goal1
+Step 3: Ask the user to enter the distance covered. Store it as covered2
+Step 4: Compute Distance Left = goal1 - covered2
+Step 5: Display Distance Left
+Step 6: End

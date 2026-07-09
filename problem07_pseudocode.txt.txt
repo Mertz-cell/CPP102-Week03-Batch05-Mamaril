@@ -1,0 +1,8 @@
+Problem 7:
+START
+INPUT Seatwork1
+INPUT Quiz2
+INPUT Exam3
+PROCESS Standing = (Seatwork1 * 0.30) + (Quiz2 * 0.30) + (Exam3 * 0.40)
+DISPLAY Standing
+END

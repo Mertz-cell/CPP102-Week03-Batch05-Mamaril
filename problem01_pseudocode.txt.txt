@@ -1,0 +1,7 @@
+Problem 1:
+START
+INPUT Distance Goal1
+INPUT Distance Covered2
+PROCESS Distance Left = Goal1 - Covered2
+DISPLAY Distance Left 
+END

@@ -1,0 +1,8 @@
+Problem 4:
+START
+INPUT Trial1
+INPUT Trial2
+INPUT Trial3
+PROCESS Average = (Trial1 + Trial2 + Trial3) / 3
+DISPLAY Average
+END

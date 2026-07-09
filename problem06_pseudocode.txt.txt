@@ -1,0 +1,8 @@
+Problem 6:
+START
+INPUT Base Pay1
+INPUT Commission Rate2
+INPUT Total Sales3
+PROCESS Total Pay = Base Pay1 + (Commission Rate2 * Total Sales3)
+DISPLAY Total Pay
+END

@@ -1,0 +1,11 @@
+Problem 5:
+START
+INPUT price 1
+INPUT quantity 1
+INPUT price 2
+INPUT quantity 2
+INPUT price 3
+INPUT quantity 3
+PROCESS total cost = (price1 * quantity1) + (price2 * quantity2) + (price3 * quantity3)
+DISPLAY total cost
+END

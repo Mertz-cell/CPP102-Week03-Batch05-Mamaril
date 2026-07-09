@@ -1,0 +1,7 @@
+Problem 8:
+Step 1: Start
+Step 2: Ask the user to enter the general average. Store it as average
+Step 3: Check if average is 90 or above
+Step 4: If yes, display "Eligible for Honor Roll"
+Step 5: If no, display "Not Eligible for Honor Roll"
+Step 6: End

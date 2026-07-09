@@ -1,0 +1,7 @@
+Problem 3:
+START
+INPUT Rate1
+INPUT Hours2
+PROCESS Parking Fee = Rates1 * Hours2
+DISPLAY Parking Fee
+END

@@ -1,0 +1,8 @@
+Problem 4:
+Step 1: Start
+Step 2: Ask the user to enter the first trial. Store it as trial1
+Step 3: Ask the user to enter the second trial. Store it as trial2
+Step 4: Ask the user to enter the third trial. Store it as trial3
+Step 5: Compute Average = (trial1 + trial2 + trial3) / 3
+Step 6: Display Average
+Step 7: End

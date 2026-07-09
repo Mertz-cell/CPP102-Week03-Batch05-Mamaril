@@ -1,0 +1,7 @@
+Problem 2:
+START
+INPUT Length1
+INPUT Width2
+PROCESS Perimeter = 2 x (Length1 + Width2)
+DISPLAY Perimeter
+END

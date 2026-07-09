@@ -1,0 +1,9 @@
+Problem 8:
+START
+INPUT Average
+IF Average >= 90 THEN
+ DISPLAY "Eligible for Honor Roll"
+ESLE
+ Display "Not Eligible for Honor Roll"
+ END IF
+END

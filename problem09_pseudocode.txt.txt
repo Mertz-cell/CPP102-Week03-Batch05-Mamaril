@@ -1,0 +1,11 @@
+Problem 9:
+START
+INPUT Diff
+IF Diff > 0 THEN
+ DISPLAY "Win"
+ELSE IF Diff < 0 THEN
+ DISPLAY "Loss"
+ELSE
+ DISPLAY "Tie"
+END IF
+END

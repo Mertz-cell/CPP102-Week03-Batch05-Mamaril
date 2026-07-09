@@ -1,0 +1,7 @@
+Problem 2:
+Step 1: Start
+Step 2: Ask the user to enter the court length. Store it as length1
+Step 3: Ask the user to enter the court width. Store it as width2
+Step 4: Compute perimeter = 2 * (length1 + width2)
+Step 5: Display perimeter
+Step 6: End

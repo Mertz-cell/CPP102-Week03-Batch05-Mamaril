@@ -1,0 +1,7 @@
+Problem 3:
+Step 1: Start
+Step 2: Ask the user to enter the rate per hour. Store it as rate1
+Step 3: Ask the user to enter the number of hours parked. Store it as hours2
+Step 4: Compute Parking Fee = rate1 * hours2
+Step 5: Display Parking Fee
+Step 6: End
